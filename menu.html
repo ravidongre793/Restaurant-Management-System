@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Seasonal Menu | Savoria Fine Dining</title>
+  <meta name="description" content="Browse Savoria's curated, seasonal menu. Filter through appetizers, premium steaks, fresh seared seafood, elegant pastries, and craft cocktails.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="navLogo">SAVORIA<span>.</span></a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link" id="navHome">Home</a>
+        <a href="menu.html" class="nav-link" id="navMenuPage">Menu</a>
+        <a href="about.html" class="nav-link" id="navAbout">About Us</a>
+        <a href="contact.html" class="nav-link" id="navContact">Contact</a>
+        <a href="contact.html" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.8rem; margin-left: 10px;" id="navBookingBtn">Book A Table</a>
+      </nav>
+
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner" style="background-image: url('images/hero-bg.png');" id="menuBanner">
+    <div class="banner-content">
+      <h1>Our Gastronomy Menu</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a><span>/</span><span>Seasonal Menu</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU FILTER & LISTING SECTION -->
+  <section class="section-padding" id="menuListingSection">
+    <div class="container">
+      
+      <!-- Category Filter Tabs -->
+      <div class="menu-filter-container reveal">
+        <button class="filter-btn active" data-filter="all" id="filterAll">All Offerings</button>
+        <button class="filter-btn" data-filter="starter" id="filterStarters">Starters</button>
+        <button class="filter-btn" data-filter="main" id="filterMains">Mains</button>
+        <button class="filter-btn" data-filter="dessert" id="filterDesserts">Desserts</button>
+        <button class="filter-btn" data-filter="drink" id="filterDrinks">Drinks</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-listing-grid reveal">
+        
+        <!-- Starter 1: Bruschetta -->
+        <div class="menu-list-item" data-category="starter" id="menuBruschetta">
+          <div class="menu-item-img">
+            <img src="images/dish-bruschetta.png" alt="Heirloom Tomato Bruschetta">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Heritage Tomato Bruschetta</h3>
+              <span class="menu-item-price">$18</span>
+            </div>
+            <p class="menu-item-desc">Fresh heritage vine tomatoes, aged balsamic reduction, wild garlic spread, toasted sourdough bread.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag vegan">🌿 Vegan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Starter 2: Lobster Bisque -->
+        <div class="menu-list-item" data-category="starter" id="menuLobsterBisque">
+          <div class="menu-item-img">
+            <img src="images/dish-lobster-bisque.png" alt="Creamy Lobster Bisque">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Creamy Lobster Bisque</h3>
+              <span class="menu-item-price">$24</span>
+            </div>
+            <p class="menu-item-desc">Creamy reduction made from fresh Atlantic lobsters, finished with cognac drizzle and chive oil.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Chef's Special</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Starter 3: Caesar Salad -->
+        <div class="menu-list-item" data-category="starter" id="menuCaesarSalad">
+          <div class="menu-item-img">
+            <img src="images/dish-caesar-salad.png" alt="Gourmet Caesar Salad">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Gourmet Caesar Salad</h3>
+              <span class="menu-item-price">$20</span>
+            </div>
+            <p class="menu-item-desc">Crisp baby gem lettuce tossed in house dressing, topped with parmesan curls and brioche croutons.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Classic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main 1: Salmon -->
+        <div class="menu-list-item" data-category="main" id="menuSalmon">
+          <div class="menu-item-img">
+            <img src="images/dish-salmon.png" alt="Pan-Seared Organic Salmon">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Seared Salmon Fillet</h3>
+              <span class="menu-item-price">$42</span>
+            </div>
+            <p class="menu-item-desc">Seared organic salmon served over roasted asparagus stalks and light lemon butter emulsified sauce.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Gluten Free</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main 2: Steak -->
+        <div class="menu-list-item" data-category="main" id="menuSteak">
+          <div class="menu-item-img">
+            <img src="images/dish-steak.png" alt="Wagyu Beef Steak">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Japanese Wagyu Steak</h3>
+              <span class="menu-item-price">$85</span>
+            </div>
+            <p class="menu-item-desc">Ultra-tender seared Japanese A5 Wagyu steak served with glazed heirloom carrots and red wine jus reduction.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Signature</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert 1: Chocolate Lava Cake -->
+        <div class="menu-list-item" data-category="dessert" id="menuChocolateLava">
+          <div class="menu-item-img">
+            <img src="images/dish-chocolate-lava.png" alt="Decadent Chocolate Lava Cake">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Decadent Chocolate Lava</h3>
+              <span class="menu-item-price">$16</span>
+            </div>
+            <p class="menu-item-desc">Rich dark chocolate molten cake with flowing hot fudge center, served with raspberry coulis.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Hot Dessert</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert 2: Tiramisu -->
+        <div class="menu-list-item" data-category="dessert" id="menuTiramisu">
+          <div class="menu-item-img">
+            <img src="images/dish-tiramisu.png" alt="Traditional Coffee Tiramisu">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Traditional Coffee Tiramisu</h3>
+              <span class="menu-item-price">$15</span>
+            </div>
+            <p class="menu-item-desc">Light espresso-soaked ladyfingers layered with creamy mascarpone custard and dark cocoa powder.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag">Contain Espresso</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drink 1: Old Fashioned Cocktail -->
+        <div class="menu-list-item" data-category="drink" id="menuCocktail">
+          <div class="menu-item-img">
+            <img src="images/drink-cocktail.png" alt="Savoria Signature Old Fashioned">
+          </div>
+          <div class="menu-item-details">
+            <div class="menu-item-head">
+              <h3 class="menu-item-name">Savoria Old Fashioned</h3>
+              <span class="menu-item-price">$19</span>
+            </div>
+            <p class="menu-item-desc">Premium Kentucky bourbon, custom citrus-infused bitters, raw sugar cube, served over single ice sphere.</p>
+            <div class="menu-item-tags">
+              <span class="menu-item-tag spicy">🔥 Bold Profile</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="section-padding cta-banner" style="background-image: url('images/restaurant-interior.png');" id="menuCta">
+    <div class="cta-content container">
+      <h2 class="section-title">Interested In <span class="text-accent">A Fully Customized Tasting Menu?</span></h2>
+      <p>Consult our executive culinary team today for tailor-made banquet menus designed for high-profile corporate banquets and private parties.</p>
+      <a href="contact.html" class="btn btn-primary" id="ctaContactBtn">Connect With Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <div class="footer-logo">SAVORIA<span>.</span></div>
+          <p>A culinary oasis crafted for food enthusiasts seeking rare sensory dining experiences. We respect past culinary roots while looking towards the future.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-tripadvisor"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h3>Operating Hours</h3>
+          <p><strong>Wednesday - Sunday</strong><br>5:00 PM - 11:00 PM</p>
+          <p><strong>Monday - Tuesday</strong><br>Closed for private events</p>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h3>Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Seasonal Menu</a></li>
+            <li><a href="about.html">Our Chef's Story</a></li>
+            <li><a href="contact.html">Table Booking</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h3>Savoria Club</h3>
+          <p>Subscribe to receive exclusive tasting menu launch alerts and private culinary recipes.</p>
+          <form style="display: flex; margin-top: 15px;" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Savoria updates!'); this.reset();">
+            <input type="email" placeholder="Your Email" required style="background: rgba(255,255,255,0.05); padding: 10px 15px; width: 100%; border: 1px solid rgba(255,255,255,0.1); border-right: none; font-size: 0.85rem;">
+            <button type="submit" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem; border: none; cursor: pointer;"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria Fine Gastronomy. All rights reserved.</p>
+        <p>Crafted for premium standard excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MAIN SCRIPT -->
+  <script src="js/main.js"></script>
+</body>
+</html>

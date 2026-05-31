@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve A Table & Contact | Savoria Fine Dining</title>
+  <meta name="description" content="Book a luxury reservation at Savoria. Check our opening hours, address details, phone numbers, and use our smart interactive reservation form.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="navLogo">SAVORIA<span>.</span></a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link" id="navHome">Home</a>
+        <a href="menu.html" class="nav-link" id="navMenuPage">Menu</a>
+        <a href="about.html" class="nav-link" id="navAbout">About Us</a>
+        <a href="contact.html" class="nav-link" id="navContact">Contact</a>
+        <a href="contact.html" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.8rem; margin-left: 10px;" id="navBookingBtn">Book A Table</a>
+      </nav>
+
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner" style="background-image: url('images/hero-bg.png');" id="contactBanner">
+    <div class="banner-content">
+      <h1>Table Reservations</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a><span>/</span><span>Reservations & Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & RESERVATION SECTION -->
+  <section class="section-padding reveal" id="contactMainSection">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Left Side: Contact Information Panel -->
+        <div class="contact-info-panel" id="contactInfoPanel">
+          <h3 style="font-size: 1.8rem; margin-bottom: 30px; font-family: var(--font-serif);">Reservation Office</h3>
+          
+          <div class="info-panel-item">
+            <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="info-content">
+              <h4>Address Location</h4>
+              <p>42 Gourmet Avenue, Culinary District<br>New York, NY 10014</p>
+            </div>
+          </div>
+
+          <div class="info-panel-item">
+            <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <div class="info-content">
+              <h4>Booking Hotlines</h4>
+              <p>Direct: +1 (212) 555-8902<br>Events: +1 (212) 555-8905</p>
+            </div>
+          </div>
+
+          <div class="info-panel-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <div class="info-content">
+              <h4>Electronic Inquiries</h4>
+              <p>reservations@savoria.com<br>privateevents@savoria.com</p>
+            </div>
+          </div>
+
+          <div class="info-panel-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="info-content">
+              <h4>Dining Service Hours</h4>
+              <p>Wednesday - Sunday: 5:00 PM - 11:00 PM<br><span style="color: var(--accent);">Reservations essential.</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Smart Interactive Reservation Form -->
+        <div class="reservation-form-container" id="reservationFormContainer">
+          <h2 class="form-title">Secure A Table</h2>
+          <p class="form-subtitle">For parties greater than 8, please phone the concierge directly.</p>
+          
+          <form id="reservationForm" novalidate>
+            <div class="form-grid">
+              
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="name" class="form-control" placeholder="Lady/Sir First Last" required>
+                <span class="error-message">This field is required.</span>
+              </div>
+
+              <!-- Email Address -->
+              <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" name="email" class="form-control" placeholder="name@domain.com" required>
+                <span class="error-message">Please enter a valid email address.</span>
+              </div>
+
+              <!-- Phone Number -->
+              <div class="form-group">
+                <label for="phoneNumber">Contact Phone</label>
+                <input type="tel" id="phoneNumber" name="phone" class="form-control" placeholder="+1 (___) ___-____" required>
+                <span class="error-message">Please enter a valid phone number (10+ digits).</span>
+              </div>
+
+              <!-- Number of Guests -->
+              <div class="form-group">
+                <label for="guestSize">Dining Party Size</label>
+                <select id="guestSize" name="guests" class="form-control" required style="background-image: url('data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27%23d4a574%27%3E%3Cpath d=%27M7 10l5 5 5-5H7z%27/%3E%3C/svg%3E'); background-position: right 15px center; background-repeat: no-repeat; padding-right: 35px; appearance: none; -webkit-appearance: none;">
+                  <option value="" disabled selected>Select headcount</option>
+                  <option value="1">1 Patrons</option>
+                  <option value="2">2 Patrons</option>
+                  <option value="3">3 Patrons</option>
+                  <option value="4">4 Patrons</option>
+                  <option value="5">5 Patrons</option>
+                  <option value="6">6 Patrons</option>
+                  <option value="7">7 Patrons</option>
+                  <option value="8">8 Patrons (Standard Max)</option>
+                </select>
+                <span class="error-message">Please select guest headcount.</span>
+              </div>
+
+              <!-- Reservation Date -->
+              <div class="form-group">
+                <label for="bookingDate">Preferred Date</label>
+                <input type="date" id="bookingDate" name="date" class="form-control" required>
+                <span class="error-message">Please select a future reservation date.</span>
+              </div>
+
+              <!-- Reservation Time -->
+              <div class="form-group">
+                <label for="bookingTime">Preferred Time</label>
+                <input type="time" id="bookingTime" name="time" class="form-control" required>
+                <span class="error-message">Please select a time within operational hours (5:00 PM - 10:00 PM).</span>
+              </div>
+
+              <!-- Special Dietary Requests -->
+              <div class="form-group full-width">
+                <label for="specialNotes">Dietary Notes & Special Requests</label>
+                <textarea id="specialNotes" name="notes" class="form-control" placeholder="Allergies, high-chairs, specific tables, anniversary celebrations..."></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;" id="submitBtn">Confirm Booking Details</button>
+            
+            <div class="form-message" id="formMessage"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="map-container reveal" id="mapSection">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.1812822459424!2d-74.00808162342934!3d40.736025071389955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f901d2d85d70!2sGreenwich%20Village%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1685000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <div class="footer-logo">SAVORIA<span>.</span></div>
+          <p>A culinary oasis crafted for food enthusiasts seeking rare sensory dining experiences. We respect past culinary roots while looking towards the future.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-tripadvisor"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h3>Operating Hours</h3>
+          <p><strong>Wednesday - Sunday</strong><br>5:00 PM - 11:00 PM</p>
+          <p><strong>Monday - Tuesday</strong><br>Closed for private events</p>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h3>Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Seasonal Menu</a></li>
+            <li><a href="about.html">Our Chef's Story</a></li>
+            <li><a href="contact.html">Table Booking</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h3>Savoria Club</h3>
+          <p>Subscribe to receive exclusive tasting menu launch alerts and private culinary recipes.</p>
+          <form style="display: flex; margin-top: 15px;" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Savoria updates!'); this.reset();">
+            <input type="email" placeholder="Your Email" required style="background: rgba(255,255,255,0.05); padding: 10px 15px; width: 100%; border: 1px solid rgba(255,255,255,0.1); border-right: none; font-size: 0.85rem;">
+            <button type="submit" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem; border: none; cursor: pointer;"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria Fine Gastronomy. All rights reserved.</p>
+        <p>Crafted for premium standard excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MAIN SCRIPT -->
+  <script src="js/main.js"></script>
+</body>
+</html>

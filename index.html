@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savoria | Fine Dining & Gastronomy Restaurant</title>
+  <meta name="description" content="Experience Savoria, where modern fine dining meets curated culinary craftsmanship. Reserve a table, browse our seasonal menu, and explore our story.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="navLogo">SAVORIA<span>.</span></a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link" id="navHome">Home</a>
+        <a href="menu.html" class="nav-link" id="navMenuPage">Menu</a>
+        <a href="about.html" class="nav-link" id="navAbout">About Us</a>
+        <a href="contact.html" class="nav-link" id="navContact">Contact</a>
+        <a href="contact.html" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.8rem; margin-left: 10px;" id="navBookingBtn">Book A Table</a>
+      </nav>
+
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" style="background-image: url('images/hero-bg.png');" id="heroSection">
+    <div class="hero-content">
+      <h2>Curated Culinary Craftsmanship</h2>
+      <h1>A Symphony Of Fine Gastronomy</h1>
+      <p>Indulge in seasonal tasting menus designed by award-winning chefs, showcasing the highest expression of modern culinary art.</p>
+      <div class="hero-btns">
+        <a href="menu.html" class="btn btn-primary" id="heroMenuBtn">View Menu</a>
+        <a href="contact.html" class="btn btn-secondary" id="heroBookBtn">Reserve Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW SECTION -->
+  <section class="section-padding reveal" id="aboutPreviewSection">
+    <div class="container">
+      <div class="about-preview-grid">
+        <div class="about-preview-img">
+          <img src="images/restaurant-interior.png" alt="Savoria Ambiance" id="interiorImg">
+        </div>
+        <div class="about-preview-content">
+          <h3 class="section-title">Where Tradition <br><span class="text-accent">Meets Modern Artistry</span></h3>
+          <p class="section-subtitle">Our Heritage & Passion</p>
+          <p>Founded on a profound respect for seasonal harvests, Savoria curates an dining journey that respects standard French cooking traditions while embracing global flavor influences.</p>
+          <p>Every element in our dining room, from the soft amber candlelight to the warm textured slate walls, has been selected to create a sensory oasis for your culinary escape.</p>
+          
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+              <h4>Farm To Table</h4>
+              <p>We source organic ingredients directly from local micro-farms daily.</p>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-wine-glass-alt"></i></div>
+              <h4>Sommelier Selections</h4>
+              <p>Immerse yourself in our catalog of over 400 biodynamic vintage wines.</p>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn btn-primary" style="margin-top: 35px;" id="learnMoreBtn">Explore Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED DISHES SECTION -->
+  <section class="section-padding reveal" style="background-color: var(--bg-secondary);" id="featuredDishesSection">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">Signature <span class="text-accent">Delicacies</span></h2>
+        <p class="section-subtitle">Exquisite Taste Highlights</p>
+      </div>
+
+      <div class="featured-grid">
+        <!-- Dish 1 -->
+        <div class="dish-card" id="dishBruschetta">
+          <div class="dish-img-wrapper">
+            <img src="images/dish-bruschetta.png" alt="Heritage Tomato Bruschetta">
+            <span class="dish-badge">Appetizer</span>
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Tomato Bruschetta</h3>
+              <span class="dish-price">$18</span>
+            </div>
+            <p class="dish-desc">Heritage heirloom vine tomatoes, aged balsamic reduction, wild garlic spread, toasted rustic sourdough.</p>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="dish-card" id="dishSalmon">
+          <div class="dish-img-wrapper">
+            <img src="images/dish-salmon.png" alt="Slow-Seared Salmon Fillet">
+            <span class="dish-badge">Signature Mains</span>
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Seared Salmon</h3>
+              <span class="dish-price">$42</span>
+            </div>
+            <p class="dish-desc">Crisp-skinned organic salmon fillet served over roasted asparagus tips, complete with rich lemon-butter reduction.</p>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="dish-card" id="dishSteak">
+          <div class="dish-img-wrapper">
+            <img src="images/dish-steak.png" alt="Pan-Seared Wagyu Beef Steak">
+            <span class="dish-badge">Chef's Choice</span>
+          </div>
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3 class="dish-title">Wagyu Beef Steak</h3>
+              <span class="dish-price">$85</span>
+            </div>
+            <p class="dish-desc">Ultra-tender seared Japanese A5 Wagyu beef steak with caramelized winter root vegetables and dark red wine jus.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="menu.html" class="btn btn-secondary" id="viewFullMenuBtn">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE TESTIMONIAL CAROUSEL -->
+  <section class="section-padding reveal testimonials-section" id="testimonialsSection">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">Dining <span class="text-accent">Impressions</span></h2>
+        <p class="section-subtitle">Kind words from our patrons</p>
+      </div>
+
+      <div class="carousel-container">
+        <div class="carousel-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+            <p class="testimonial-text">"Savoria is a masterpiece of fine dining. The seared wagyu beef steak literally melted in my mouth, and the sommelier wine recommendations were stunning."</p>
+            <h4 class="testimonial-author">Lady Evelyn Sterling</h4>
+            <p class="testimonial-role">Gourmet Critic & Journalist</p>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+            <p class="testimonial-text">"From the custom hand-blown glassware to the impeccable table pacing, Savoria creates a multisensory dining experience that stays with you long after the meal."</p>
+            <h4 class="testimonial-author">Chef Marcus Thorne</h4>
+            <p class="testimonial-role">Culinary Consultant</p>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+            <p class="testimonial-text">"The perfect spot for special occasions. The chocolate lava cake is an unforgettable culinary revelation. Incredible ambiance and exceptional service!"</p>
+            <h4 class="testimonial-author">Elena Rostova</h4>
+            <p class="testimonial-role">Elite Concierge Specialist</p>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="carousel-btn carousel-btn-prev"><i class="fa-solid fa-chevron-left"></i></div>
+        <div class="carousel-btn carousel-btn-next"><i class="fa-solid fa-chevron-right"></i></div>
+
+        <!-- Dot Indicators -->
+        <div class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION BANNER -->
+  <section class="section-padding cta-banner" style="background-image: url('images/restaurant-interior.png');" id="ctaSection">
+    <div class="cta-content container">
+      <h2 class="section-title">Join Us For <span class="text-accent">An Unforgettable Culinary Affair</span></h2>
+      <p>Whether celebrate a milestone, a romantic evening, or simply standard fine gastronomy, our doors are open to greet you.</p>
+      <a href="contact.html" class="btn btn-primary" id="ctaBookBtn">Book A Table Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <div class="footer-logo">SAVORIA<span>.</span></div>
+          <p>A culinary oasis crafted for food enthusiasts seeking rare sensory dining experiences. We respect past culinary roots while looking towards the future.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-tripadvisor"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h3>Operating Hours</h3>
+          <p><strong>Wednesday - Sunday</strong><br>5:00 PM - 11:00 PM</p>
+          <p><strong>Monday - Tuesday</strong><br>Closed for private events</p>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h3>Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Seasonal Menu</a></li>
+            <li><a href="about.html">Our Chef's Story</a></li>
+            <li><a href="contact.html">Table Booking</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h3>Savoria Club</h3>
+          <p>Subscribe to receive exclusive tasting menu launch alerts and private culinary recipes.</p>
+          <form style="display: flex; margin-top: 15px;" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Savoria updates!'); this.reset();">
+            <input type="email" placeholder="Your Email" required style="background: rgba(255,255,255,0.05); padding: 10px 15px; width: 100%; border: 1px solid rgba(255,255,255,0.1); border-right: none; font-size: 0.85rem;">
+            <button type="submit" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem; border: none; cursor: pointer;"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria Fine Gastronomy. All rights reserved.</p>
+        <p>Crafted for premium standard excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MAIN SCRIPT -->
+  <script src="js/main.js"></script>
+</body>
+</html>
